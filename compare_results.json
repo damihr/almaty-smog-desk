@@ -3821,21 +3821,21 @@
   "mae_when_disagree": 12.43
  },
  "live": {
-  "based_on": "2026-12-08",
-  "for": "2026-12-09",
+  "based_on": "2026-12-09",
+  "for": "2026-12-10",
   "cut": 37.5,
-  "today": 110.7,
+  "today": 75.5,
   "pred": {
-   "Persistence": 110.7,
-   "Ridge": 97.2,
-   "Gradient boosting": 98.7,
-   "LSTM": 99.9,
-   "Chronos-Bolt (zero-shot)": 84.1,
-   "Ensemble (average)": 95.0
+   "Persistence": 75.5,
+   "Ridge": 71.2,
+   "Gradient boosting": 50.8,
+   "LSTM": 73.2,
+   "Chronos-Bolt (zero-shot)": 71.3,
+   "Ensemble (average)": 66.6
   },
   "chronos_band": [
-   44.0,
-   145.4
+   37.6,
+   125.1
   ],
   "votes_indoors": 4,
   "n_models": 4

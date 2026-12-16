@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16 17:30",
- "for": "2026-12-16",
+ "generated": "2026-12-17 02:48",
+ "for": "2026-12-17",
  "sensors": [
   {
    "id": 6158096,
@@ -8,30 +8,30 @@
    "provider": "AirGradient",
    "lat": 43.281,
    "lon": 76.824,
-   "now": 25.8,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 26.6,
-   "based_on": "2026-12-15",
-   "forecast": 52.5,
-   "forecast_cat": "Unhealthy for sensitive groups",
+   "now": 59.5,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 40.8,
+   "based_on": "2026-12-16",
+   "forecast": 58.2,
+   "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 50.5,
-    "Gradient boosting": 74.3,
-    "Chronos-Bolt": 32.7
+    "Ridge": 57.5,
+    "Gradient boosting": 78.7,
+    "Chronos-Bolt": 38.2
    },
    "band": [
-    -0.5,
-    97.0
+    18.7,
+    86.3
    ],
    "last_days": [
-    73.6,
     62.0,
     73.1,
     83.4,
     53.2,
     26.6,
-    33.4
+    40.8,
+    91.3
    ]
   },
   {
@@ -40,30 +40,30 @@
    "provider": "AirGradient",
    "lat": 43.2639,
    "lon": 76.8193,
-   "now": 38.7,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 28.4,
-   "based_on": "2026-12-15",
-   "forecast": 52.1,
-   "forecast_cat": "Unhealthy for sensitive groups",
+   "now": 73.8,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 41.0,
+   "based_on": "2026-12-16",
+   "forecast": 56.0,
+   "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 50.7,
-    "Gradient boosting": 71.4,
-    "Chronos-Bolt": 34.2
+    "Ridge": 56.4,
+    "Gradient boosting": 74.1,
+    "Chronos-Bolt": 37.5
    },
    "band": [
-    3.2,
+    24.1,
     101.4
    ],
    "last_days": [
-    74.7,
     36.7,
     60.8,
     63.4,
     66.4,
     28.4,
-    35.2
+    41.0,
+    75.4
    ]
   },
   {
@@ -72,30 +72,30 @@
    "provider": "AirGradient",
    "lat": 43.241181,
    "lon": 76.933831,
-   "now": 53.0,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 46.3,
-   "based_on": "2026-12-15",
-   "forecast": 59.1,
+   "now": 78.5,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 50.5,
+   "based_on": "2026-12-16",
+   "forecast": 61.6,
    "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 57.7,
-    "Gradient boosting": 78.4,
-    "Chronos-Bolt": 41.2
+    "Ridge": 61.0,
+    "Gradient boosting": 77.0,
+    "Chronos-Bolt": 46.9
    },
    "band": [
-    26.8,
-    73.3
+    33.9,
+    78.2
    ],
    "last_days": [
-    83.4,
     31.7,
     56.6,
     46.9,
     44.9,
     46.3,
-    42.6
+    50.5,
+    76.7
    ]
   },
   {
@@ -104,30 +104,30 @@
    "provider": "AirGradient",
    "lat": 43.2497,
    "lon": 76.9458,
-   "now": 49.6,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 40.7,
-   "based_on": "2026-12-15",
-   "forecast": 55.0,
-   "forecast_cat": "Unhealthy for sensitive groups",
+   "now": 83.3,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 47.0,
+   "based_on": "2026-12-16",
+   "forecast": 56.0,
+   "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 54.5,
-    "Gradient boosting": 75.6,
-    "Chronos-Bolt": 34.9
+    "Ridge": 58.7,
+    "Gradient boosting": 68.0,
+    "Chronos-Bolt": 41.3
    },
    "band": [
-    22.9,
-    71.1
+    30.8,
+    77.0
    ],
    "last_days": [
-    84.5,
     28.4,
     54.0,
     44.6,
     41.3,
     40.7,
-    38.4
+    47.0,
+    90.2
    ]
   },
   {
@@ -136,30 +136,30 @@
    "provider": "AirGradient",
    "lat": 43.2213,
    "lon": 76.7846,
-   "now": 45.1,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 35.5,
-   "based_on": "2026-12-15",
-   "forecast": 50.2,
-   "forecast_cat": "Unhealthy for sensitive groups",
+   "now": 79.0,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 46.5,
+   "based_on": "2026-12-16",
+   "forecast": 55.9,
+   "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 51.6,
-    "Gradient boosting": 66.1,
-    "Chronos-Bolt": 33.0
+    "Ridge": 58.2,
+    "Gradient boosting": 68.8,
+    "Chronos-Bolt": 40.8
    },
    "band": [
-    19.9,
-    75.5
+    31.6,
+    90.6
    ],
    "last_days": [
-    67.6,
     31.2,
     61.3,
     50.6,
     47.2,
     35.5,
-    40.9
+    46.5,
+    93.0
    ]
   },
   {
@@ -168,30 +168,30 @@
    "provider": "AirGradient",
    "lat": 43.3838,
    "lon": 77.1163,
-   "now": 47.7,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 34.5,
-   "based_on": "2026-12-15",
-   "forecast": 54.6,
-   "forecast_cat": "Unhealthy for sensitive groups",
+   "now": 107.2,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 57.4,
+   "based_on": "2026-12-16",
+   "forecast": 68.0,
+   "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 52.3,
-    "Gradient boosting": 76.6,
-    "Chronos-Bolt": 35.1
+    "Ridge": 64.4,
+    "Gradient boosting": 91.9,
+    "Chronos-Bolt": 47.5
    },
    "band": [
-    22.7,
-    97.2
+    29.7,
+    121.3
    ],
    "last_days": [
-    98.2,
     41.0,
     61.3,
     58.8,
     40.5,
     34.5,
-    39.6
+    57.4,
+    77.7
    ]
   },
   {
@@ -200,30 +200,30 @@
    "provider": "AirGradient",
    "lat": 43.3503,
    "lon": 76.9888,
-   "now": 20.4,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 15.5,
-   "based_on": "2026-12-15",
-   "forecast": 37.4,
+   "now": 58.0,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 27.6,
+   "based_on": "2026-12-16",
+   "forecast": 45.8,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 41.1,
-    "Gradient boosting": 50.2,
-    "Chronos-Bolt": 20.9
+    "Ridge": 47.2,
+    "Gradient boosting": 64.9,
+    "Chronos-Bolt": 25.2
    },
    "band": [
-    -5.4,
-    70.2
+    11.9,
+    68.8
    ],
    "last_days": [
-    67.9,
     29.7,
     49.4,
     48.8,
     37.3,
     15.5,
-    17.7
+    27.6,
+    51.5
    ]
   },
   {
@@ -232,30 +232,30 @@
    "provider": "AirGradient",
    "lat": 43.3958,
    "lon": 76.9865,
-   "now": 18.3,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 12.6,
-   "based_on": "2026-12-15",
-   "forecast": 36.5,
+   "now": 58.6,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 29.2,
+   "based_on": "2026-12-16",
+   "forecast": 47.7,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 39.6,
-    "Gradient boosting": 49.2,
-    "Chronos-Bolt": 20.7
+    "Ridge": 47.7,
+    "Gradient boosting": 67.9,
+    "Chronos-Bolt": 27.6
    },
    "band": [
-    -12.8,
-    70.9
+    7.0,
+    72.0
    ],
    "last_days": [
-    69.7,
     25.3,
     48.0,
     48.9,
     38.9,
     12.6,
-    16.5
+    29.2,
+    50.5
    ]
   },
   {
@@ -264,30 +264,30 @@
    "provider": "AirGradient",
    "lat": 43.3364,
    "lon": 76.9775,
-   "now": 29.6,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 18.1,
-   "based_on": "2026-12-15",
-   "forecast": 47.9,
+   "now": 67.4,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 34.7,
+   "based_on": "2026-12-16",
+   "forecast": 51.6,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 45.4,
-    "Gradient boosting": 67.8,
-    "Chronos-Bolt": 30.5
+    "Ridge": 52.6,
+    "Gradient boosting": 68.2,
+    "Chronos-Bolt": 34.0
    },
    "band": [
-    -7.3,
-    100.2
+    13.9,
+    93.7
    ],
    "last_days": [
-    86.2,
     33.7,
     57.1,
     61.1,
     58.0,
     18.1,
-    23.4
+    34.7,
+    61.8
    ]
   },
   {
@@ -296,30 +296,30 @@
    "provider": "AirGradient",
    "lat": 43.3695,
    "lon": 76.9869,
-   "now": 9.6,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 8.3,
-   "based_on": "2026-12-15",
-   "forecast": 33.6,
-   "forecast_cat": "Moderate",
+   "now": 46.1,
+   "now_cat": "Unhealthy for sensitive groups",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 16.6,
+   "based_on": "2026-12-16",
+   "forecast": 38.2,
+   "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 37.3,
-    "Gradient boosting": 48.0,
-    "Chronos-Bolt": 15.4
+    "Ridge": 41.4,
+    "Gradient boosting": 57.2,
+    "Chronos-Bolt": 15.9
    },
    "band": [
-    -19.2,
-    68.6
+    -3.4,
+    56.7
    ],
    "last_days": [
-    68.3,
     26.7,
     50.1,
     50.7,
     32.5,
     8.3,
-    8.2
+    16.6,
+    40.8
    ]
   },
   {
@@ -328,30 +328,30 @@
    "provider": "AirGradient",
    "lat": 43.3454,
    "lon": 76.9588,
-   "now": 34.3,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 20.8,
-   "based_on": "2026-12-15",
-   "forecast": 45.8,
+   "now": 69.6,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 40.3,
+   "based_on": "2026-12-16",
+   "forecast": 52.4,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 46.3,
-    "Gradient boosting": 65.5,
-    "Chronos-Bolt": 25.6
+    "Ridge": 55.2,
+    "Gradient boosting": 66.8,
+    "Chronos-Bolt": 35.2
    },
    "band": [
-    -5.4,
-    85.1
+    18.2,
+    92.4
    ],
    "last_days": [
-    86.5,
     35.9,
     59.6,
     58.2,
     50.1,
     20.8,
-    27.5
+    40.3,
+    62.1
    ]
   },
   {
@@ -360,30 +360,30 @@
    "provider": "AirGradient",
    "lat": 43.3253,
    "lon": 76.9676,
-   "now": 26.1,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 18.8,
-   "based_on": "2026-12-15",
-   "forecast": 40.0,
+   "now": 69.6,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 36.0,
+   "based_on": "2026-12-16",
+   "forecast": 50.8,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 43.7,
-    "Gradient boosting": 52.5,
-    "Chronos-Bolt": 23.7
+    "Ridge": 51.9,
+    "Gradient boosting": 68.9,
+    "Chronos-Bolt": 31.6
    },
    "band": [
-    -1.1,
-    75.4
+    17.6,
+    82.6
    ],
    "last_days": [
-    77.2,
     31.0,
     52.5,
     48.7,
     42.9,
     18.8,
-    22.1
+    36.0,
+    63.3
    ]
   },
   {
@@ -392,30 +392,30 @@
    "provider": "AirGradient",
    "lat": 43.3439,
    "lon": 77.0072,
-   "now": 30.2,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 22.3,
-   "based_on": "2026-12-15",
-   "forecast": 44.8,
+   "now": 67.7,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 33.3,
+   "based_on": "2026-12-16",
+   "forecast": 50.3,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 46.0,
-    "Gradient boosting": 61.3,
-    "Chronos-Bolt": 27.0
+    "Ridge": 51.6,
+    "Gradient boosting": 70.1,
+    "Chronos-Bolt": 29.3
    },
    "band": [
-    4.1,
-    83.7
+    18.6,
+    80.4
    ],
    "last_days": [
-    86.0,
     35.7,
     55.2,
     54.4,
     41.7,
     22.3,
-    22.4
+    33.3,
+    64.9
    ]
   },
   {
@@ -424,30 +424,30 @@
    "provider": "AirGradient",
    "lat": 43.3105,
    "lon": 76.8742,
-   "now": 24.3,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 17.5,
-   "based_on": "2026-12-15",
-   "forecast": 43.0,
+   "now": 49.5,
+   "now_cat": "Unhealthy for sensitive groups",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 29.0,
+   "based_on": "2026-12-16",
+   "forecast": 48.1,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 44.2,
-    "Gradient boosting": 57.6,
-    "Chronos-Bolt": 27.1
+    "Ridge": 49.3,
+    "Gradient boosting": 66.3,
+    "Chronos-Bolt": 28.6
    },
    "band": [
-    -10.0,
-    93.0
+    9.9,
+    82.9
    ],
    "last_days": [
-    72.7,
     32.3,
     58.2,
     59.7,
     54.5,
     17.5,
-    22.3
+    29.0,
+    45.1
    ]
   },
   {
@@ -456,30 +456,30 @@
    "provider": "AirGradient",
    "lat": 43.3382,
    "lon": 76.8995,
-   "now": 17.9,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 11.1,
-   "based_on": "2026-12-15",
-   "forecast": 35.6,
+   "now": 43.2,
+   "now_cat": "Unhealthy for sensitive groups",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 22.3,
+   "based_on": "2026-12-16",
+   "forecast": 41.6,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 39.3,
-    "Gradient boosting": 46.5,
-    "Chronos-Bolt": 21.0
+    "Ridge": 44.5,
+    "Gradient boosting": 58.3,
+    "Chronos-Bolt": 22.2
    },
    "band": [
-    -13.3,
-    82.9
+    4.3,
+    73.1
    ],
    "last_days": [
-    64.4,
     24.1,
     51.8,
     49.2,
     45.5,
     11.1,
-    13.9
+    22.3,
+    40.6
    ]
   },
   {
@@ -488,30 +488,30 @@
    "provider": "AirGradient",
    "lat": 43.3575,
    "lon": 76.9354,
-   "now": 9.3,
+   "now": 33.0,
    "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 5.0,
-   "based_on": "2026-12-15",
-   "forecast": 31.8,
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 11.1,
+   "based_on": "2026-12-16",
+   "forecast": 35.0,
    "forecast_cat": "Moderate",
    "models": {
-    "Ridge": 34.0,
-    "Gradient boosting": 49.9,
-    "Chronos-Bolt": 11.5
+    "Ridge": 37.4,
+    "Gradient boosting": 56.6,
+    "Chronos-Bolt": 11.0
    },
    "band": [
-    -20.2,
-    59.3
+    -6.3,
+    48.0
    ],
    "last_days": [
-    55.2,
     18.3,
     43.2,
     41.5,
     28.2,
     5.0,
-    5.5
+    11.1,
+    35.5
    ]
   },
   {
@@ -520,30 +520,30 @@
    "provider": "AirGradient",
    "lat": 43.3238,
    "lon": 76.9111,
-   "now": 15.0,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 12.8,
-   "based_on": "2026-12-15",
-   "forecast": 35.5,
+   "now": 66.9,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 24.3,
+   "based_on": "2026-12-16",
+   "forecast": 43.6,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 39.9,
-    "Gradient boosting": 47.1,
-    "Chronos-Bolt": 19.6
+    "Ridge": 45.5,
+    "Gradient boosting": 62.3,
+    "Chronos-Bolt": 23.0
    },
    "band": [
-    -10.5,
-    73.3
+    7.4,
+    68.6
    ],
    "last_days": [
-    64.4,
     29.5,
     52.4,
     47.9,
     40.3,
     12.8,
-    12.6
+    24.3,
+    57.3
    ]
   },
   {
@@ -552,30 +552,30 @@
    "provider": "AirGradient",
    "lat": 43.3251,
    "lon": 76.9866,
-   "now": 28.3,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 16.4,
-   "based_on": "2026-12-15",
-   "forecast": 39.3,
+   "now": 68.5,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 31.2,
+   "based_on": "2026-12-16",
+   "forecast": 48.8,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 42.5,
-    "Gradient boosting": 54.1,
-    "Chronos-Bolt": 21.3
+    "Ridge": 49.7,
+    "Gradient boosting": 69.7,
+    "Chronos-Bolt": 27.0
    },
    "band": [
-    -3.9,
-    78.6
+    13.6,
+    80.0
    ],
    "last_days": [
-    78.5,
     32.7,
     56.8,
     52.6,
     36.4,
     16.4,
-    20.3
+    31.2,
+    64.9
    ]
   },
   {
@@ -584,30 +584,30 @@
    "provider": "AirGradient",
    "lat": 43.2452,
    "lon": 76.9075,
-   "now": 43.1,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 32.3,
-   "based_on": "2026-12-15",
-   "forecast": 49.0,
+   "now": 65.7,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 39.6,
+   "based_on": "2026-12-16",
+   "forecast": 52.7,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 49.3,
-    "Gradient boosting": 68.9,
-    "Chronos-Bolt": 28.8
+    "Ridge": 53.9,
+    "Gradient boosting": 70.4,
+    "Chronos-Bolt": 33.9
    },
    "band": [
-    17.4,
-    64.5
+    25.9,
+    69.6
    ],
    "last_days": [
-    70.2,
     25.8,
     53.4,
     43.4,
     37.6,
     32.3,
-    32.1
+    39.6,
+    62.9
    ]
   },
   {
@@ -616,30 +616,30 @@
    "provider": "AirGradient",
    "lat": 43.2537,
    "lon": 76.9064,
-   "now": 44.1,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 35.8,
-   "based_on": "2026-12-15",
-   "forecast": 53.4,
+   "now": 71.2,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 42.6,
+   "based_on": "2026-12-16",
+   "forecast": 55.2,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 52.2,
-    "Gradient boosting": 73.7,
-    "Chronos-Bolt": 34.1
+    "Ridge": 56.5,
+    "Gradient boosting": 70.1,
+    "Chronos-Bolt": 39.0
    },
    "band": [
-    24.3,
-    73.5
+    33.1,
+    81.4
    ],
    "last_days": [
-    74.1,
     33.3,
     60.8,
     49.3,
     43.2,
     35.8,
-    34.3
+    42.6,
+    69.7
    ]
   },
   {
@@ -648,30 +648,30 @@
    "provider": "AirGradient",
    "lat": 43.2414,
    "lon": 76.8608,
-   "now": 32.6,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 21.8,
-   "based_on": "2026-12-15",
-   "forecast": 39.0,
+   "now": 57.0,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 31.8,
+   "based_on": "2026-12-16",
+   "forecast": 49.3,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 44.1,
-    "Gradient boosting": 51.4,
-    "Chronos-Bolt": 21.6
+    "Ridge": 49.4,
+    "Gradient boosting": 71.0,
+    "Chronos-Bolt": 27.5
    },
    "band": [
-    4.2,
-    69.2
+    18.3,
+    71.0
    ],
    "last_days": [
-    65.2,
     22.8,
     55.7,
     45.0,
     39.2,
     21.8,
-    24.5
+    31.8,
+    61.7
    ]
   },
   {
@@ -680,30 +680,30 @@
    "provider": "AirGradient",
    "lat": 43.2536,
    "lon": 76.9283,
-   "now": 47.4,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 36.0,
-   "based_on": "2026-12-15",
-   "forecast": 53.7,
+   "now": 71.0,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 42.0,
+   "based_on": "2026-12-16",
+   "forecast": 54.5,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 52.5,
-    "Gradient boosting": 75.5,
-    "Chronos-Bolt": 32.9
+    "Ridge": 56.3,
+    "Gradient boosting": 69.7,
+    "Chronos-Bolt": 37.3
    },
    "band": [
-    22.2,
-    73.5
+    30.6,
+    79.9
    ],
    "last_days": [
-    84.2,
     30.5,
     60.4,
     47.9,
     40.7,
     36.0,
-    34.3
+    42.0,
+    67.9
    ]
   },
   {
@@ -712,30 +712,30 @@
    "provider": "AirGradient",
    "lat": 43.2734,
    "lon": 76.939,
-   "now": 78.8,
+   "now": 124.0,
    "now_cat": "Unhealthy",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 65.1,
-   "based_on": "2026-12-15",
-   "forecast": 87.8,
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 87.1,
+   "based_on": "2026-12-16",
+   "forecast": 92.7,
    "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 76.3,
-    "Gradient boosting": 106.9,
-    "Chronos-Bolt": 80.1
+    "Ridge": 85.8,
+    "Gradient boosting": 108.0,
+    "Chronos-Bolt": 84.2
    },
    "band": [
-    51.3,
-    184.8
+    59.4,
+    186.0
    ],
    "last_days": [
-    113.3,
     55.4,
     118.4,
     82.5,
     109.3,
     65.1,
-    70.1
+    87.1,
+    98.0
    ]
   },
   {
@@ -744,30 +744,30 @@
    "provider": "AirGradient",
    "lat": 43.2209,
    "lon": 76.8362,
-   "now": 52.7,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 41.5,
-   "based_on": "2026-12-15",
-   "forecast": 56.3,
+   "now": 88.4,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 55.5,
+   "based_on": "2026-12-16",
+   "forecast": 66.9,
    "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 56.1,
-    "Gradient boosting": 76.5,
-    "Chronos-Bolt": 36.4
+    "Ridge": 63.8,
+    "Gradient boosting": 84.9,
+    "Chronos-Bolt": 52.1
    },
    "band": [
-    23.5,
-    67.7
+    32.6,
+    91.3
    ],
    "last_days": [
-    76.7,
     38.9,
     68.9,
     58.8,
     45.8,
     41.5,
-    45.5
+    55.5,
+    94.1
    ]
   },
   {
@@ -776,30 +776,30 @@
    "provider": "AirGradient",
    "lat": 43.274,
    "lon": 76.9108,
-   "now": 40.6,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 29.5,
-   "based_on": "2026-12-15",
-   "forecast": 52.2,
+   "now": 70.1,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 41.3,
+   "based_on": "2026-12-16",
+   "forecast": 55.1,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 50.4,
-    "Gradient boosting": 73.4,
-    "Chronos-Bolt": 32.7
+    "Ridge": 56.3,
+    "Gradient boosting": 71.5,
+    "Chronos-Bolt": 37.6
    },
    "band": [
-    12.3,
-    93.6
+    27.8,
+    94.8
    ],
    "last_days": [
-    79.0,
     35.1,
     61.6,
     59.7,
     52.8,
     29.5,
-    32.0
+    41.3,
+    71.3
    ]
   },
   {
@@ -808,30 +808,30 @@
    "provider": "AirGradient",
    "lat": 43.2197,
    "lon": 76.8015,
-   "now": 41.5,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 30.9,
-   "based_on": "2026-12-15",
-   "forecast": 46.2,
+   "now": 73.6,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 40.6,
+   "based_on": "2026-12-16",
+   "forecast": 53.3,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 49.0,
-    "Gradient boosting": 63.0,
-    "Chronos-Bolt": 26.6
+    "Ridge": 54.8,
+    "Gradient boosting": 69.0,
+    "Chronos-Bolt": 36.2
    },
    "band": [
-    10.4,
-    65.0
+    25.1,
+    71.0
    ],
    "last_days": [
-    64.5,
     28.9,
     61.2,
     52.0,
     41.9,
     30.9,
-    33.0
+    40.6,
+    77.0
    ]
   },
   {
@@ -840,30 +840,30 @@
    "provider": "AirGradient",
    "lat": 43.2604,
    "lon": 76.8725,
-   "now": 30.2,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 24.6,
-   "based_on": "2026-12-15",
-   "forecast": 42.2,
+   "now": 60.6,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 31.5,
+   "based_on": "2026-12-16",
+   "forecast": 50.2,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 45.7,
-    "Gradient boosting": 55.3,
-    "Chronos-Bolt": 25.4
+    "Ridge": 49.8,
+    "Gradient boosting": 71.6,
+    "Chronos-Bolt": 29.3
    },
    "band": [
-    8.7,
-    75.4
+    21.3,
+    73.0
    ],
    "last_days": [
-    63.9,
     25.4,
     53.5,
     50.6,
     42.3,
     24.6,
-    24.0
+    31.5,
+    68.1
    ]
   },
   {
@@ -872,30 +872,30 @@
    "provider": "AirGradient",
    "lat": 43.2811,
    "lon": 76.8806,
-   "now": 30.6,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 18.7,
-   "based_on": "2026-12-15",
-   "forecast": 37.9,
+   "now": 50.8,
+   "now_cat": "Unhealthy for sensitive groups",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 32.6,
+   "based_on": "2026-12-16",
+   "forecast": 49.4,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 43.0,
-    "Gradient boosting": 48.4,
-    "Chronos-Bolt": 22.3
+    "Ridge": 49.9,
+    "Gradient boosting": 69.5,
+    "Chronos-Bolt": 28.7
    },
    "band": [
-    -0.8,
-    72.2
+    17.3,
+    76.9
    ],
    "last_days": [
-    60.1,
     30.2,
     53.8,
     52.6,
     42.1,
     18.7,
-    27.2
+    32.6,
+    56.9
    ]
   },
   {
@@ -904,30 +904,30 @@
    "provider": "AirGradient",
    "lat": 43.2466,
    "lon": 76.8681,
-   "now": 26.7,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 18.9,
-   "based_on": "2026-12-15",
-   "forecast": 36.3,
+   "now": 47.8,
+   "now_cat": "Unhealthy for sensitive groups",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 26.9,
+   "based_on": "2026-12-16",
+   "forecast": 46.6,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 41.6,
-    "Gradient boosting": 50.5,
-    "Chronos-Bolt": 16.8
+    "Ridge": 46.1,
+    "Gradient boosting": 69.3,
+    "Chronos-Bolt": 24.3
    },
    "band": [
-    3.6,
-    64.8
+    18.2,
+    70.6
    ],
    "last_days": [
-    59.1,
     18.9,
     47.1,
     42.1,
     30.4,
     18.9,
-    21.0
+    26.9,
+    54.6
    ]
   },
   {
@@ -936,30 +936,30 @@
    "provider": "AirGradient",
    "lat": 43.21574,
    "lon": 76.791652,
-   "now": 41.4,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 33.5,
-   "based_on": "2026-12-15",
-   "forecast": 47.7,
+   "now": 79.8,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 43.9,
+   "based_on": "2026-12-16",
+   "forecast": 55.3,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 50.4,
-    "Gradient boosting": 62.7,
-    "Chronos-Bolt": 30.0
+    "Ridge": 56.6,
+    "Gradient boosting": 69.5,
+    "Chronos-Bolt": 39.8
    },
    "band": [
-    14.9,
-    68.1
+    26.9,
+    76.8
    ],
    "last_days": [
-    63.1,
     30.0,
     62.4,
     46.3,
     45.9,
     33.5,
-    36.2
+    43.9,
+    76.6
    ]
   },
   {
@@ -968,30 +968,30 @@
    "provider": "AirGradient",
    "lat": 43.2227,
    "lon": 76.8467,
-   "now": 46.0,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 34.8,
-   "based_on": "2026-12-15",
-   "forecast": 50.9,
-   "forecast_cat": "Unhealthy for sensitive groups",
+   "now": 72.3,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 45.0,
+   "based_on": "2026-12-16",
+   "forecast": 56.1,
+   "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 51.3,
-    "Gradient boosting": 71.6,
-    "Chronos-Bolt": 29.7
+    "Ridge": 57.0,
+    "Gradient boosting": 69.5,
+    "Chronos-Bolt": 41.9
    },
    "band": [
-    15.7,
-    60.5
+    25.7,
+    76.1
    ],
    "last_days": [
-    63.8,
     28.6,
     60.4,
     47.2,
     44.0,
     34.8,
-    37.5
+    45.0,
+    72.7
    ]
   },
   {
@@ -1000,30 +1000,30 @@
    "provider": "AirGradient",
    "lat": 43.2509,
    "lon": 76.8338,
-   "now": 31.0,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 22.8,
-   "based_on": "2026-12-15",
-   "forecast": 43.4,
+   "now": 64.5,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 32.8,
+   "based_on": "2026-12-16",
+   "forecast": 50.6,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 45.8,
-    "Gradient boosting": 56.0,
-    "Chronos-Bolt": 28.5
+    "Ridge": 50.7,
+    "Gradient boosting": 70.4,
+    "Chronos-Bolt": 30.7
    },
    "band": [
-    -1.8,
-    87.8
+    17.2,
+    84.3
    ],
    "last_days": [
-    59.3,
     25.4,
     55.9,
     56.9,
     54.0,
     22.8,
-    25.9
+    32.8,
+    72.1
    ]
   },
   {
@@ -1032,30 +1032,30 @@
    "provider": "AirGradient",
    "lat": 43.2427,
    "lon": 76.8175,
-   "now": 35.8,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 24.3,
-   "based_on": "2026-12-15",
-   "forecast": 47.3,
+   "now": 68.2,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 36.2,
+   "based_on": "2026-12-16",
+   "forecast": 51.6,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 47.5,
-    "Gradient boosting": 68.3,
-    "Chronos-Bolt": 26.2
+    "Ridge": 53.1,
+    "Gradient boosting": 69.4,
+    "Chronos-Bolt": 32.1
    },
    "band": [
-    -1.0,
-    84.7
+    20.5,
+    84.1
    ],
    "last_days": [
-    72.2,
     31.2,
     62.2,
     57.8,
     53.3,
     24.3,
-    30.5
+    36.2,
+    75.8
    ]
   },
   {
@@ -1064,30 +1064,30 @@
    "provider": "AirGradient",
    "lat": 43.2018,
    "lon": 76.9368,
-   "now": 55.8,
-   "now_cat": "Unhealthy",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 54.1,
-   "based_on": "2026-12-15",
-   "forecast": 57.5,
+   "now": 41.8,
+   "now_cat": "Unhealthy for sensitive groups",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 44.5,
+   "based_on": "2026-12-16",
+   "forecast": 56.1,
    "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 56.8,
-    "Gradient boosting": 72.0,
-    "Chronos-Bolt": 43.6
+    "Ridge": 55.6,
+    "Gradient boosting": 68.2,
+    "Chronos-Bolt": 44.4
    },
    "band": [
-    15.5,
-    89.5
+    17.6,
+    83.4
    ],
    "last_days": [
-    33.2,
     25.6,
     40.1,
     18.0,
     37.8,
     54.1,
-    41.8
+    44.5,
+    40.7
    ]
   },
   {
@@ -1096,30 +1096,30 @@
    "provider": "AirGradient",
    "lat": 43.2634,
    "lon": 76.9319,
-   "now": 46.6,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 36.3,
-   "based_on": "2026-12-15",
-   "forecast": 54.3,
-   "forecast_cat": "Unhealthy for sensitive groups",
+   "now": 72.3,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 44.9,
+   "based_on": "2026-12-16",
+   "forecast": 56.0,
+   "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 53.2,
-    "Gradient boosting": 74.6,
-    "Chronos-Bolt": 35.1
+    "Ridge": 58.0,
+    "Gradient boosting": 69.9,
+    "Chronos-Bolt": 40.1
    },
    "band": [
-    24.0,
-    88.0
+    32.7,
+    96.8
    ],
    "last_days": [
-    82.5,
     32.3,
     65.0,
     51.0,
     43.6,
     36.3,
-    36.2
+    44.9,
+    68.9
    ]
   },
   {
@@ -1128,30 +1128,30 @@
    "provider": "AirGradient",
    "lat": 43.168,
    "lon": 76.9163,
-   "now": 53.2,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 52.4,
-   "based_on": "2026-12-15",
-   "forecast": 55.6,
-   "forecast_cat": "Unhealthy",
+   "now": 23.1,
+   "now_cat": "Moderate",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 26.4,
+   "based_on": "2026-12-16",
+   "forecast": 46.2,
+   "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 53.8,
-    "Gradient boosting": 74.5,
-    "Chronos-Bolt": 38.6
+    "Ridge": 45.7,
+    "Gradient boosting": 61.1,
+    "Chronos-Bolt": 32.0
    },
    "band": [
-    6.2,
-    74.3
+    4.0,
+    65.5
    ],
    "last_days": [
-    7.0,
     24.7,
     37.5,
     10.2,
     30.9,
     52.4,
-    27.4
+    26.4,
+    35.5
    ]
   },
   {
@@ -1160,30 +1160,30 @@
    "provider": "AirGradient",
    "lat": 43.450782,
    "lon": 76.943029,
-   "now": 19.9,
+   "now": 21.1,
    "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 21.8,
-   "based_on": "2026-12-15",
-   "forecast": 47.3,
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 17.0,
+   "based_on": "2026-12-16",
+   "forecast": 40.4,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 45.8,
-    "Gradient boosting": 59.8,
-    "Chronos-Bolt": 36.3
+    "Ridge": 44.2,
+    "Gradient boosting": 53.8,
+    "Chronos-Bolt": 23.1
    },
    "band": [
-    -1.4,
-    89.7
+    -4.6,
+    66.1
    ],
    "last_days": [
-    65.2,
     36.2,
     60.6,
     68.1,
     52.3,
     21.8,
-    11.7
+    17.0,
+    8.9
    ]
   },
   {
@@ -1192,30 +1192,30 @@
    "provider": "AirGradient",
    "lat": 43.2362,
    "lon": 76.9652,
-   "now": 59.4,
+   "now": 68.0,
    "now_cat": "Unhealthy",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 49.1,
-   "based_on": "2026-12-15",
-   "forecast": 59.9,
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 50.6,
+   "based_on": "2026-12-16",
+   "forecast": 61.1,
    "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 57.2,
-    "Gradient boosting": 78.7,
-    "Chronos-Bolt": 43.8
+    "Ridge": 59.7,
+    "Gradient boosting": 74.2,
+    "Chronos-Bolt": 49.4
    },
    "band": [
-    20.4,
-    82.7
+    23.3,
+    89.4
    ],
    "last_days": [
-    66.9,
     26.1,
     48.8,
     35.1,
     35.8,
     49.1,
-    44.3
+    50.6,
+    73.9
    ]
   },
   {
@@ -1224,30 +1224,30 @@
    "provider": "AirGradient",
    "lat": 43.303307,
    "lon": 77.185303,
-   "now": 75.5,
+   "now": 109.6,
    "now_cat": "Unhealthy",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 70.3,
-   "based_on": "2026-12-15",
-   "forecast": 75.9,
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 90.0,
+   "based_on": "2026-12-16",
+   "forecast": 88.9,
    "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 71.3,
-    "Gradient boosting": 92.5,
-    "Chronos-Bolt": 63.8
+    "Ridge": 82.5,
+    "Gradient boosting": 104.5,
+    "Chronos-Bolt": 79.6
    },
    "band": [
-    49.8,
-    125.3
+    51.2,
+    157.2
    ],
    "last_days": [
-    70.1,
     57.1,
     63.7,
     54.5,
     65.1,
     70.3,
-    73.5
+    90.0,
+    100.0
    ]
   },
   {
@@ -1256,30 +1256,30 @@
    "provider": "AirGradient",
    "lat": 43.2204,
    "lon": 76.9544,
-   "now": 47.5,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 38.8,
-   "based_on": "2026-12-15",
-   "forecast": 51.8,
+   "now": 58.4,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 38.6,
+   "based_on": "2026-12-16",
+   "forecast": 54.2,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 50.3,
-    "Gradient boosting": 69.4,
-    "Chronos-Bolt": 35.6
+    "Ridge": 52.2,
+    "Gradient boosting": 72.3,
+    "Chronos-Bolt": 38.2
    },
    "band": [
-    18.6,
-    64.7
+    19.8,
+    67.6
    ],
    "last_days": [
-    52.8,
     21.4,
     37.3,
     28.1,
     32.3,
     38.8,
-    30.7
+    38.6,
+    55.6
    ]
   },
   {
@@ -1288,30 +1288,30 @@
    "provider": "AirGradient",
    "lat": 43.1729,
    "lon": 76.8154,
-   "now": 47.2,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 33.9,
-   "based_on": "2026-12-15",
-   "forecast": 50.2,
+   "now": 20.5,
+   "now_cat": "Moderate",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 33.5,
+   "based_on": "2026-12-16",
+   "forecast": 51.3,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 46.2,
-    "Gradient boosting": 72.8,
-    "Chronos-Bolt": 31.6
+    "Ridge": 48.2,
+    "Gradient boosting": 72.6,
+    "Chronos-Bolt": 33.2
    },
    "band": [
-    13.1,
-    70.4
+    12.7,
+    68.5
    ],
    "last_days": [
-    24.7,
     19.6,
     38.0,
     18.8,
     30.1,
     33.9,
-    29.4
+    33.5,
+    22.8
    ]
   },
   {
@@ -1320,30 +1320,30 @@
    "provider": "AirGradient",
    "lat": 43.2777,
    "lon": 77.0055,
-   "now": 49.9,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 41.9,
-   "based_on": "2026-12-15",
-   "forecast": 57.3,
+   "now": 74.5,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 56.3,
+   "based_on": "2026-12-16",
+   "forecast": 64.9,
    "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 55.5,
-    "Gradient boosting": 79.9,
-    "Chronos-Bolt": 36.5
+    "Ridge": 63.8,
+    "Gradient boosting": 82.0,
+    "Chronos-Bolt": 49.0
    },
    "band": [
-    27.5,
-    72.6
+    31.6,
+    103.5
    ],
    "last_days": [
-    93.7,
     40.9,
     58.3,
     45.3,
     37.7,
     41.9,
-    41.9
+    56.3,
+    62.1
    ]
   },
   {
@@ -1352,30 +1352,30 @@
    "provider": "AirGradient",
    "lat": 43.1952,
    "lon": 76.8645,
-   "now": 51.9,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 45.9,
-   "based_on": "2026-12-15",
-   "forecast": 55.0,
-   "forecast_cat": "Unhealthy for sensitive groups",
+   "now": 72.0,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 45.4,
+   "based_on": "2026-12-16",
+   "forecast": 56.6,
+   "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 55.4,
-    "Gradient boosting": 66.9,
-    "Chronos-Bolt": 42.5
+    "Ridge": 57.0,
+    "Gradient boosting": 68.4,
+    "Chronos-Bolt": 44.3
    },
    "band": [
-    27.6,
-    71.6
+    29.1,
+    73.1
    ],
    "last_days": [
-    48.7,
     33.2,
     48.7,
     38.4,
     39.4,
     45.9,
-    39.2
+    45.4,
+    69.8
    ]
   },
   {
@@ -1384,30 +1384,30 @@
    "provider": "AirGradient",
    "lat": 43.24293,
    "lon": 76.957006,
-   "now": 51.6,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 45.6,
-   "based_on": "2026-12-15",
-   "forecast": 58.6,
+   "now": 76.9,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 48.8,
+   "based_on": "2026-12-16",
+   "forecast": 60.1,
    "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 57.0,
-    "Gradient boosting": 77.6,
-    "Chronos-Bolt": 41.1
+    "Ridge": 59.9,
+    "Gradient boosting": 73.5,
+    "Chronos-Bolt": 46.9
    },
    "band": [
-    25.8,
-    69.9
+    30.3,
+    76.7
    ],
    "last_days": [
-    85.9,
     31.2,
     52.0,
     44.2,
     41.7,
     45.6,
-    41.1
+    48.8,
+    76.4
    ]
   },
   {
@@ -1416,30 +1416,30 @@
    "provider": "AirGradient",
    "lat": 43.1933,
    "lon": 76.9035,
-   "now": 61.2,
+   "now": 58.5,
    "now_cat": "Unhealthy",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 56.9,
-   "based_on": "2026-12-15",
-   "forecast": 62.8,
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 51.2,
+   "based_on": "2026-12-16",
+   "forecast": 61.6,
    "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 60.7,
-    "Gradient boosting": 78.0,
-    "Chronos-Bolt": 49.6
+    "Ridge": 60.5,
+    "Gradient boosting": 73.0,
+    "Chronos-Bolt": 51.4
    },
    "band": [
-    24.6,
-    93.2
+    25.6,
+    92.4
    ],
    "last_days": [
-    51.1,
     32.4,
     52.5,
     32.5,
     40.8,
     56.9,
-    46.1
+    51.2,
+    59.3
    ]
   },
   {
@@ -1448,30 +1448,30 @@
    "provider": "AirGradient",
    "lat": 43.2355,
    "lon": 76.9113,
-   "now": 49.1,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 38.0,
-   "based_on": "2026-12-15",
-   "forecast": 51.2,
-   "forecast_cat": "Unhealthy for sensitive groups",
+   "now": 73.2,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 44.6,
+   "based_on": "2026-12-16",
+   "forecast": 56.3,
+   "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 51.8,
-    "Gradient boosting": 68.3,
-    "Chronos-Bolt": 33.3
+    "Ridge": 56.5,
+    "Gradient boosting": 70.8,
+    "Chronos-Bolt": 41.7
    },
    "band": [
-    21.8,
-    60.6
+    27.9,
+    71.3
    ],
    "last_days": [
-    70.0,
     26.9,
     48.6,
     40.2,
     37.0,
     38.0,
-    36.5
+    44.6,
+    69.3
    ]
   },
   {
@@ -1480,30 +1480,30 @@
    "provider": "AirGradient",
    "lat": 43.3782,
    "lon": 76.8364,
-   "now": 36.7,
+   "now": 44.3,
    "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 10.0,
-   "based_on": "2026-12-15",
-   "forecast": 35.9,
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 27.4,
+   "based_on": "2026-12-16",
+   "forecast": 46.9,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 39.1,
-    "Gradient boosting": 46.6,
-    "Chronos-Bolt": 22.0
+    "Ridge": 47.0,
+    "Gradient boosting": 64.9,
+    "Chronos-Bolt": 28.9
    },
    "band": [
-    -19.8,
-    82.9
+    3.0,
+    81.9
    ],
    "last_days": [
-    64.1,
     25.2,
     52.6,
     54.5,
     48.3,
     10.0,
-    21.8
+    27.4,
+    52.2
    ]
   },
   {
@@ -1512,30 +1512,30 @@
    "provider": "AirGradient",
    "lat": 43.4134,
    "lon": 76.914,
-   "now": 21.9,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 18.6,
-   "based_on": "2026-12-15",
-   "forecast": 49.3,
+   "now": 54.6,
+   "now_cat": "Unhealthy for sensitive groups",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 28.5,
+   "based_on": "2026-12-16",
+   "forecast": 51.7,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 45.7,
-    "Gradient boosting": 65.5,
-    "Chronos-Bolt": 36.7
+    "Ridge": 50.3,
+    "Gradient boosting": 71.0,
+    "Chronos-Bolt": 33.8
    },
    "band": [
-    -5.6,
-    103.4
+    7.0,
+    89.5
    ],
    "last_days": [
-    96.9,
     37.5,
     59.8,
     64.3,
     56.0,
     18.6,
-    16.7
+    28.5,
+    48.6
    ]
   },
   {
@@ -1544,30 +1544,30 @@
    "provider": "AirGradient",
    "lat": 43.219879,
    "lon": 76.859159,
-   "now": 40.7,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 32.5,
-   "based_on": "2026-12-15",
-   "forecast": 48.7,
+   "now": 68.8,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 40.5,
+   "based_on": "2026-12-16",
+   "forecast": 54.2,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 48.5,
-    "Gradient boosting": 69.3,
-    "Chronos-Bolt": 28.2
+    "Ridge": 53.7,
+    "Gradient boosting": 70.7,
+    "Chronos-Bolt": 38.1
    },
    "band": [
-    15.8,
-    54.6
+    22.3,
+    68.3
    ],
    "last_days": [
-    58.0,
     22.6,
     50.5,
     39.9,
     37.1,
     32.5,
-    33.9
+    40.5,
+    69.7
    ]
   },
   {
@@ -1576,30 +1576,30 @@
    "provider": "AirGradient",
    "lat": 43.2114,
    "lon": 76.8434,
-   "now": 49.9,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 36.4,
-   "based_on": "2026-12-15",
-   "forecast": 50.7,
-   "forecast_cat": "Unhealthy for sensitive groups",
+   "now": 77.3,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 50.2,
+   "based_on": "2026-12-16",
+   "forecast": 60.5,
+   "forecast_cat": "Unhealthy",
    "models": {
-    "Ridge": 50.6,
-    "Gradient boosting": 68.4,
-    "Chronos-Bolt": 33.1
+    "Ridge": 58.7,
+    "Gradient boosting": 74.1,
+    "Chronos-Bolt": 48.6
    },
    "band": [
-    22.1,
-    58.1
+    26.3,
+    82.1
    ],
    "last_days": [
-    53.4,
     26.4,
     53.5,
     43.2,
     38.2,
     36.4,
-    42.0
+    50.2,
+    76.0
    ]
   },
   {
@@ -1608,30 +1608,30 @@
    "provider": "AirGradient",
    "lat": 43.214577,
    "lon": 76.871985,
-   "now": 32.7,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 80.6,
-   "based_on": "2026-12-15",
-   "forecast": 72.8,
-   "forecast_cat": "Unhealthy",
+   "now": 59.9,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 36.2,
+   "based_on": "2026-12-16",
+   "forecast": 54.5,
+   "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 68.8,
-    "Gradient boosting": 86.8,
-    "Chronos-Bolt": 62.8
+    "Ridge": 54.2,
+    "Gradient boosting": 69.0,
+    "Chronos-Bolt": 40.5
    },
    "band": [
-    22.2,
-    128.5
+    18.6,
+    81.7
    ],
    "last_days": [
-    41.2,
     40.3,
     33.1,
     31.1,
     27.2,
     80.6,
-    31.4
+    36.2,
+    60.3
    ]
   },
   {
@@ -1640,30 +1640,30 @@
    "provider": "AirGradient",
    "lat": 43.2103,
    "lon": 76.9083,
-   "now": 49.9,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 41.2,
-   "based_on": "2026-12-15",
-   "forecast": 53.3,
+   "now": 65.2,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 40.8,
+   "based_on": "2026-12-16",
+   "forecast": 54.4,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 52.3,
-    "Gradient boosting": 69.2,
-    "Chronos-Bolt": 38.5
+    "Ridge": 53.9,
+    "Gradient boosting": 68.7,
+    "Chronos-Bolt": 40.5
    },
    "band": [
-    19.3,
-    68.2
+    21.6,
+    70.1
    ],
    "last_days": [
-    54.4,
     23.6,
     41.3,
     32.9,
     36.3,
     41.2,
-    33.6
+    40.8,
+    61.0
    ]
   },
   {
@@ -1672,30 +1672,30 @@
    "provider": "AirGradient",
    "lat": 43.2255,
    "lon": 76.8685,
-   "now": 42.2,
-   "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 35.5,
-   "based_on": "2026-12-15",
-   "forecast": 49.1,
+   "now": 68.3,
+   "now_cat": "Unhealthy",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 40.0,
+   "based_on": "2026-12-16",
+   "forecast": 53.6,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 51.2,
-    "Gradient boosting": 64.7,
-    "Chronos-Bolt": 31.4
+    "Ridge": 54.5,
+    "Gradient boosting": 70.6,
+    "Chronos-Bolt": 35.8
    },
    "band": [
-    15.9,
-    64.4
+    25.1,
+    66.4
    ],
    "last_days": [
-    67.0,
     25.7,
     55.5,
     43.0,
     43.6,
     35.5,
-    32.8
+    40.0,
+    71.2
    ]
   },
   {
@@ -1704,30 +1704,30 @@
    "provider": "AirGradient",
    "lat": 43.1919,
    "lon": 76.9681,
-   "now": 61.3,
-   "now_cat": "Unhealthy",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 53.7,
-   "based_on": "2026-12-15",
-   "forecast": 57.2,
-   "forecast_cat": "Unhealthy",
+   "now": 42.8,
+   "now_cat": "Unhealthy for sensitive groups",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 40.5,
+   "based_on": "2026-12-16",
+   "forecast": 53.8,
+   "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 56.8,
-    "Gradient boosting": 71.8,
-    "Chronos-Bolt": 43.0
+    "Ridge": 53.7,
+    "Gradient boosting": 65.9,
+    "Chronos-Bolt": 41.7
    },
    "band": [
-    13.4,
-    89.3
+    15.6,
+    82.4
    ],
    "last_days": [
-    30.6,
     30.9,
     39.8,
     15.1,
     39.0,
     53.7,
-    34.8
+    40.5,
+    43.7
    ]
   },
   {
@@ -1736,30 +1736,30 @@
    "provider": "AirGradient",
    "lat": 43.201,
    "lon": 76.9136,
-   "now": 49.1,
+   "now": 37.9,
    "now_cat": "Unhealthy for sensitive groups",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 44.7,
-   "based_on": "2026-12-15",
-   "forecast": 54.2,
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 35.6,
+   "based_on": "2026-12-16",
+   "forecast": 52.3,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 53.2,
-    "Gradient boosting": 69.1,
-    "Chronos-Bolt": 40.3
+    "Ridge": 51.2,
+    "Gradient boosting": 68.6,
+    "Chronos-Bolt": 37.3
    },
    "band": [
-    19.0,
-    74.8
+    18.2,
+    69.8
    ],
    "last_days": [
-    44.7,
     22.7,
     40.1,
     27.4,
     34.9,
     44.7,
-    30.4
+    35.6,
+    37.6
    ]
   },
   {
@@ -1768,30 +1768,30 @@
    "provider": "AirGradient",
    "lat": 43.3322,
    "lon": 76.6498,
-   "now": 13.1,
-   "now_cat": "Moderate",
-   "last_reading": "2026-12-16 16:00:00",
-   "today": 12.0,
-   "based_on": "2026-12-15",
-   "forecast": 33.7,
-   "forecast_cat": "Moderate",
+   "now": 41.7,
+   "now_cat": "Unhealthy for sensitive groups",
+   "last_reading": "2026-12-17 00:00:00",
+   "today": 17.6,
+   "based_on": "2026-12-16",
+   "forecast": 40.4,
+   "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
-    "Ridge": 39.1,
-    "Gradient boosting": 47.1,
-    "Chronos-Bolt": 14.7
+    "Ridge": 42.2,
+    "Gradient boosting": 57.3,
+    "Chronos-Bolt": 21.5
    },
    "band": [
-    -10.9,
-    247.9
+    2.5,
+    205.0
    ],
    "last_days": [
-    50.0,
     32.9,
     59.2,
     47.1,
     42.1,
     12.0,
-    14.2
+    17.6,
+    51.9
    ]
   }
  ],

@@ -2420,7 +2420,7 @@
    63.29999923706055,
    45.79999923706055,
    42.599998474121094,
-   48.70000076293945,
+   48.599998474121094,
    58.29999923706055,
    54.099998474121094,
    44.29999923706055,
@@ -3824,18 +3824,18 @@
   "based_on": "2026-12-18",
   "for": "2026-12-19",
   "cut": 37.5,
-  "today": 93.9,
+  "today": 94.6,
   "pred": {
-   "Persistence": 93.9,
-   "Ridge": 70.9,
-   "Gradient boosting": 93.2,
-   "LSTM": 66.0,
-   "Chronos-Bolt (zero-shot)": 83.9,
-   "Ensemble (average)": 78.5
+   "Persistence": 94.6,
+   "Ridge": 71.2,
+   "Gradient boosting": 93.7,
+   "LSTM": 70.9,
+   "Chronos-Bolt (zero-shot)": 84.3,
+   "Ensemble (average)": 80.0
   },
   "chronos_band": [
-   51.0,
-   126.0
+   51.2,
+   126.8
   ],
   "votes_indoors": 4,
   "n_models": 4

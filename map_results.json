@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 03:20",
+ "generated": "2026-12-20 06:08",
  "for": "2026-12-20",
  "sensors": [
   {
@@ -13,16 +13,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 102.3,
    "based_on": "2026-12-19",
-   "forecast": 83.2,
+   "forecast": 84.1,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 78.7,
     "Gradient boosting": 79.4,
-    "Chronos-Bolt": 91.5
+    "Chronos-Bolt": 94.2
    },
    "band": [
-    56.6,
-    122.9
+    64.3,
+    116.6
    ],
    "last_days": [
     83.4,
@@ -50,11 +50,11 @@
    "models": {
     "Ridge": 82.3,
     "Gradient boosting": 72.3,
-    "Chronos-Bolt": 94.1
+    "Chronos-Bolt": 94.0
    },
    "band": [
-    47.1,
-    148.6
+    51.9,
+    141.1
    ],
    "last_days": [
     63.4,
@@ -77,16 +77,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 51.4,
    "based_on": "2026-12-19",
-   "forecast": 56.1,
+   "forecast": 56.9,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 53.8,
     "Gradient boosting": 58.0,
-    "Chronos-Bolt": 56.6
+    "Chronos-Bolt": 59.0
    },
    "band": [
-    30.2,
-    93.0
+    31.7,
+    97.5
    ],
    "last_days": [
     46.9,
@@ -109,16 +109,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 52.7,
    "based_on": "2026-12-19",
-   "forecast": 52.7,
+   "forecast": 53.5,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
     "Ridge": 53.6,
     "Gradient boosting": 48.1,
-    "Chronos-Bolt": 56.3
+    "Chronos-Bolt": 58.7
    },
    "band": [
-    29.3,
-    91.4
+    30.7,
+    96.3
    ],
    "last_days": [
     44.6,
@@ -141,16 +141,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 98.2,
    "based_on": "2026-12-19",
-   "forecast": 85.1,
+   "forecast": 84.1,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 75.8,
     "Gradient boosting": 84.3,
-    "Chronos-Bolt": 95.2
+    "Chronos-Bolt": 92.3
    },
    "band": [
-    54.4,
-    146.1
+    63.1,
+    123.5
    ],
    "last_days": [
     50.6,
@@ -173,16 +173,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 138.5,
    "based_on": "2026-12-19",
-   "forecast": 98.3,
+   "forecast": 99.7,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 95.5,
     "Gradient boosting": 71.1,
-    "Chronos-Bolt": 128.3
+    "Chronos-Bolt": 132.5
    },
    "band": [
-    79.3,
-    190.4
+    84.5,
+    192.9
    ],
    "last_days": [
     58.8,
@@ -205,16 +205,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 86.1,
    "based_on": "2026-12-19",
-   "forecast": 60.7,
+   "forecast": 60.6,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 66.1,
     "Gradient boosting": 38.2,
-    "Chronos-Bolt": 77.8
+    "Chronos-Bolt": 77.6
    },
    "band": [
-    47.5,
-    108.2
+    46.4,
+    110.5
    ],
    "last_days": [
     48.8,
@@ -237,16 +237,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 80.3,
    "based_on": "2026-12-19",
-   "forecast": 57.6,
+   "forecast": 57.9,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 63.5,
     "Gradient boosting": 38.8,
-    "Chronos-Bolt": 70.7
+    "Chronos-Bolt": 71.5
    },
    "band": [
-    40.2,
-    99.3
+    40.5,
+    101.8
    ],
    "last_days": [
     48.9,
@@ -269,16 +269,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 115.6,
    "based_on": "2026-12-19",
-   "forecast": 83.0,
+   "forecast": 83.4,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 81.8,
     "Gradient boosting": 73.6,
-    "Chronos-Bolt": 93.7
+    "Chronos-Bolt": 94.8
    },
    "band": [
-    46.1,
-    149.5
+    45.7,
+    158.0
    ],
    "last_days": [
     61.1,
@@ -301,16 +301,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 79.2,
    "based_on": "2026-12-19",
-   "forecast": 59.0,
+   "forecast": 59.1,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 61.4,
     "Gradient boosting": 46.0,
-    "Chronos-Bolt": 69.7
+    "Chronos-Bolt": 69.8
    },
    "band": [
-    36.8,
-    101.2
+    35.9,
+    103.6
    ],
    "last_days": [
     50.7,
@@ -333,16 +333,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 122.6,
    "based_on": "2026-12-19",
-   "forecast": 88.6,
+   "forecast": 89.0,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 85.8,
     "Gradient boosting": 70.4,
-    "Chronos-Bolt": 109.7
+    "Chronos-Bolt": 110.8
    },
    "band": [
-    64.0,
-    163.1
+    65.1,
+    166.0
    ],
    "last_days": [
     58.2,
@@ -365,16 +365,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 102.7,
    "based_on": "2026-12-19",
-   "forecast": 77.4,
+   "forecast": 77.6,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 75.0,
     "Gradient boosting": 64.4,
-    "Chronos-Bolt": 92.9
+    "Chronos-Bolt": 93.2
    },
    "band": [
-    55.5,
-    135.2
+    55.1,
+    138.0
    ],
    "last_days": [
     48.7,
@@ -397,16 +397,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 100.0,
    "based_on": "2026-12-19",
-   "forecast": 76.2,
+   "forecast": 76.3,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 74.2,
     "Gradient boosting": 62.9,
-    "Chronos-Bolt": 91.5
+    "Chronos-Bolt": 91.7
    },
    "band": [
-    55.4,
-    130.8
+    55.1,
+    132.6
    ],
    "last_days": [
     54.4,
@@ -429,16 +429,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 119.0,
    "based_on": "2026-12-19",
-   "forecast": 83.8,
+   "forecast": 84.5,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 82.6,
     "Gradient boosting": 72.1,
-    "Chronos-Bolt": 96.7
+    "Chronos-Bolt": 98.8
    },
    "band": [
-    46.5,
-    161.4
+    47.1,
+    171.4
    ],
    "last_days": [
     59.7,
@@ -461,16 +461,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 98.9,
    "based_on": "2026-12-19",
-   "forecast": 68.9,
+   "forecast": 69.3,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 71.7,
     "Gradient boosting": 54.6,
-    "Chronos-Bolt": 80.6
+    "Chronos-Bolt": 81.7
    },
    "band": [
-    38.2,
-    127.2
+    38.4,
+    132.1
    ],
    "last_days": [
     49.2,
@@ -493,16 +493,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 80.8,
    "based_on": "2026-12-19",
-   "forecast": 57.3,
+   "forecast": 57.4,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 60.6,
     "Gradient boosting": 41.6,
-    "Chronos-Bolt": 69.7
+    "Chronos-Bolt": 70.0
    },
    "band": [
-    34.6,
-    107.6
+    33.6,
+    110.9
    ],
    "last_days": [
     41.5,
@@ -525,16 +525,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 95.3,
    "based_on": "2026-12-19",
-   "forecast": 60.5,
+   "forecast": 60.6,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 70.1,
     "Gradient boosting": 30.2,
-    "Chronos-Bolt": 81.2
+    "Chronos-Bolt": 81.7
    },
    "band": [
-    43.7,
-    121.6
+    42.7,
+    125.6
    ],
    "last_days": [
     47.9,
@@ -557,16 +557,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 94.1,
    "based_on": "2026-12-19",
-   "forecast": 68.0,
+   "forecast": 67.7,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 70.6,
     "Gradient boosting": 47.2,
-    "Chronos-Bolt": 86.0
+    "Chronos-Bolt": 85.4
    },
    "band": [
-    51.8,
-    120.3
+    49.7,
+    122.9
    ],
    "last_days": [
     52.6,
@@ -597,8 +597,8 @@
     "Chronos-Bolt": 59.1
    },
    "band": [
-    32.5,
-    89.8
+    32.7,
+    89.2
    ],
    "last_days": [
     43.4,
@@ -621,16 +621,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 83.3,
    "based_on": "2026-12-19",
-   "forecast": 67.0,
+   "forecast": 66.0,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 67.2,
     "Gradient boosting": 51.9,
-    "Chronos-Bolt": 81.7
+    "Chronos-Bolt": 78.7
    },
    "band": [
-    52.8,
-    113.1
+    49.7,
+    111.1
    ],
    "last_days": [
     49.3,
@@ -653,16 +653,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 78.0,
    "based_on": "2026-12-19",
-   "forecast": 58.0,
+   "forecast": 56.8,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 62.7,
     "Gradient boosting": 39.5,
-    "Chronos-Bolt": 71.6
+    "Chronos-Bolt": 68.3
    },
    "band": [
-    37.5,
-    108.3
+    36.6,
+    101.8
    ],
    "last_days": [
     45.0,
@@ -685,16 +685,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 64.0,
    "based_on": "2026-12-19",
-   "forecast": 56.5,
+   "forecast": 56.4,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 58.0,
     "Gradient boosting": 45.9,
-    "Chronos-Bolt": 65.6
+    "Chronos-Bolt": 65.2
    },
    "band": [
-    37.7,
-    98.6
+    37.1,
+    98.4
    ],
    "last_days": [
     47.9,
@@ -717,16 +717,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 148.3,
    "based_on": "2026-12-19",
-   "forecast": 99.4,
+   "forecast": 99.1,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 106.0,
     "Gradient boosting": 74.0,
-    "Chronos-Bolt": 118.3
+    "Chronos-Bolt": 117.4
    },
    "band": [
-    71.3,
-    171.7
+    69.1,
+    178.3
    ],
    "last_days": [
     82.5,
@@ -749,16 +749,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 69.8,
    "based_on": "2026-12-19",
-   "forecast": 70.4,
+   "forecast": 69.5,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 63.7,
     "Gradient boosting": 73.9,
-    "Chronos-Bolt": 73.5
+    "Chronos-Bolt": 71.0
    },
    "band": [
-    38.8,
-    119.3
+    41.5,
+    103.5
    ],
    "last_days": [
     58.8,
@@ -781,16 +781,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 119.3,
    "based_on": "2026-12-19",
-   "forecast": 88.8,
+   "forecast": 88.3,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 84.3,
     "Gradient boosting": 77.2,
-    "Chronos-Bolt": 104.8
+    "Chronos-Bolt": 103.5
    },
    "band": [
-    60.1,
-    161.0
+    57.2,
+    171.2
    ],
    "last_days": [
     59.7,
@@ -813,16 +813,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 77.5,
    "based_on": "2026-12-19",
-   "forecast": 65.4,
+   "forecast": 63.5,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 64.5,
     "Gradient boosting": 55.4,
-    "Chronos-Bolt": 76.2
+    "Chronos-Bolt": 70.7
    },
    "band": [
-    39.5,
-    121.2
+    43.1,
+    97.7
    ],
    "last_days": [
     52.0,
@@ -845,16 +845,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 104.0,
    "based_on": "2026-12-19",
-   "forecast": 76.0,
+   "forecast": 75.6,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 75.5,
     "Gradient boosting": 62.4,
-    "Chronos-Bolt": 89.9
+    "Chronos-Bolt": 88.7
    },
    "band": [
-    49.2,
-    137.9
+    47.3,
+    144.5
    ],
    "last_days": [
     50.6,
@@ -877,16 +877,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 104.2,
    "based_on": "2026-12-19",
-   "forecast": 74.9,
+   "forecast": 74.8,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 75.2,
     "Gradient boosting": 61.3,
-    "Chronos-Bolt": 88.4
+    "Chronos-Bolt": 88.0
    },
    "band": [
-    47.8,
-    136.5
+    45.8,
+    146.0
    ],
    "last_days": [
     52.6,
@@ -909,16 +909,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 77.6,
    "based_on": "2026-12-19",
-   "forecast": 60.9,
+   "forecast": 58.6,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 61.3,
     "Gradient boosting": 46.1,
-    "Chronos-Bolt": 75.4
+    "Chronos-Bolt": 68.3
    },
    "band": [
-    36.4,
-    123.8
+    34.9,
+    106.3
    ],
    "last_days": [
     42.1,
@@ -941,16 +941,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 81.9,
    "based_on": "2026-12-19",
-   "forecast": 66.7,
+   "forecast": 64.7,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 66.8,
     "Gradient boosting": 53.2,
-    "Chronos-Bolt": 80.1
+    "Chronos-Bolt": 74.1
    },
    "band": [
-    42.2,
-    128.1
+    45.7,
+    104.6
    ],
    "last_days": [
     46.3,
@@ -973,16 +973,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 54.5,
    "based_on": "2026-12-19",
-   "forecast": 53.7,
+   "forecast": 53.0,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
     "Ridge": 53.9,
     "Gradient boosting": 47.6,
-    "Chronos-Bolt": 59.4
+    "Chronos-Bolt": 57.5
    },
    "band": [
-    28.6,
-    102.7
+    31.6,
+    88.9
    ],
    "last_days": [
     47.2,
@@ -1005,16 +1005,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 104.1,
    "based_on": "2026-12-19",
-   "forecast": 75.1,
+   "forecast": 74.9,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 76.4,
     "Gradient boosting": 64.7,
-    "Chronos-Bolt": 84.2
+    "Chronos-Bolt": 83.7
    },
    "band": [
-    41.2,
-    131.5
+    41.9,
+    133.6
    ],
    "last_days": [
     56.9,
@@ -1037,16 +1037,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 100.7,
    "based_on": "2026-12-19",
-   "forecast": 76.0,
+   "forecast": 74.7,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 75.0,
     "Gradient boosting": 65.3,
-    "Chronos-Bolt": 87.6
+    "Chronos-Bolt": 83.9
    },
    "band": [
-    42.1,
-    141.8
+    44.8,
+    127.0
    ],
    "last_days": [
     57.8,
@@ -1069,16 +1069,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 18.9,
    "based_on": "2026-12-19",
-   "forecast": 32.6,
+   "forecast": 33.6,
    "forecast_cat": "Moderate",
    "models": {
     "Ridge": 35.6,
     "Gradient boosting": 32.4,
-    "Chronos-Bolt": 29.8
+    "Chronos-Bolt": 32.7
    },
    "band": [
-    0.6,
-    64.3
+    4.4,
+    68.2
    ],
    "last_days": [
     18.0,
@@ -1101,16 +1101,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 99.2,
    "based_on": "2026-12-19",
-   "forecast": 82.8,
+   "forecast": 81.3,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 74.8,
     "Gradient boosting": 77.6,
-    "Chronos-Bolt": 95.9
+    "Chronos-Bolt": 91.7
    },
    "band": [
-    60.1,
-    137.2
+    54.5,
+    137.8
    ],
    "last_days": [
     51.0,
@@ -1133,16 +1133,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 11.1,
    "based_on": "2026-12-19",
-   "forecast": 28.7,
+   "forecast": 28.6,
    "forecast_cat": "Moderate",
    "models": {
     "Ridge": 29.1,
     "Gradient boosting": 30.7,
-    "Chronos-Bolt": 26.2
+    "Chronos-Bolt": 26.1
    },
    "band": [
-    -2.1,
-    59.4
+    -0.7,
+    61.3
    ],
    "last_days": [
     10.2,
@@ -1165,16 +1165,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 88.8,
    "based_on": "2026-12-19",
-   "forecast": 57.3,
+   "forecast": 57.9,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 65.8,
     "Gradient boosting": 44.2,
-    "Chronos-Bolt": 61.8
+    "Chronos-Bolt": 63.7
    },
    "band": [
-    20.3,
-    117.3
+    20.1,
+    124.7
    ],
    "last_days": [
     68.1,
@@ -1197,16 +1197,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 29.8,
    "based_on": "2026-12-19",
-   "forecast": 50.6,
+   "forecast": 51.9,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
     "Ridge": 43.6,
     "Gradient boosting": 66.7,
-    "Chronos-Bolt": 41.6
+    "Chronos-Bolt": 45.4
    },
    "band": [
-    7.5,
-    88.3
+    10.7,
+    98.6
    ],
    "last_days": [
     35.1,
@@ -1229,16 +1229,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 71.3,
    "based_on": "2026-12-19",
-   "forecast": 75.1,
+   "forecast": 75.6,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 69.2,
     "Gradient boosting": 76.9,
-    "Chronos-Bolt": 79.1
+    "Chronos-Bolt": 80.6
    },
    "band": [
-    53.0,
-    119.8
+    52.0,
+    123.8
    ],
    "last_days": [
     54.5,
@@ -1261,16 +1261,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 19.3,
    "based_on": "2026-12-19",
-   "forecast": 33.8,
+   "forecast": 35.1,
    "forecast_cat": "Moderate",
    "models": {
     "Ridge": 35.7,
     "Gradient boosting": 36.5,
-    "Chronos-Bolt": 29.1
+    "Chronos-Bolt": 33.1
    },
    "band": [
-    1.6,
-    65.8
+    4.8,
+    75.7
    ],
    "last_days": [
     28.1,
@@ -1293,16 +1293,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 15.2,
    "based_on": "2026-12-19",
-   "forecast": 28.5,
+   "forecast": 30.1,
    "forecast_cat": "Moderate",
    "models": {
     "Ridge": 31.2,
     "Gradient boosting": 31.9,
-    "Chronos-Bolt": 22.5
+    "Chronos-Bolt": 27.2
    },
    "band": [
-    -2.3,
-    54.4
+    4.6,
+    58.6
    ],
    "last_days": [
     18.8,
@@ -1325,16 +1325,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 84.6,
    "based_on": "2026-12-19",
-   "forecast": 74.5,
+   "forecast": 74.2,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 69.1,
     "Gradient boosting": 68.4,
-    "Chronos-Bolt": 86.1
+    "Chronos-Bolt": 85.0
    },
    "band": [
-    58.9,
-    116.6
+    56.3,
+    117.9
    ],
    "last_days": [
     45.3,
@@ -1357,16 +1357,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 30.1,
    "based_on": "2026-12-19",
-   "forecast": 42.8,
+   "forecast": 44.3,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
     "Ridge": 42.7,
     "Gradient boosting": 47.4,
-    "Chronos-Bolt": 38.3
+    "Chronos-Bolt": 42.8
    },
    "band": [
-    13.0,
-    76.5
+    18.8,
+    89.8
    ],
    "last_days": [
     38.4,
@@ -1389,16 +1389,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 43.5,
    "based_on": "2026-12-19",
-   "forecast": 54.6,
-   "forecast_cat": "Unhealthy for sensitive groups",
+   "forecast": 55.8,
+   "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 49.9,
     "Gradient boosting": 64.2,
-    "Chronos-Bolt": 49.7
+    "Chronos-Bolt": 53.3
    },
    "band": [
-    22.8,
-    86.6
+    26.0,
+    94.0
    ],
    "last_days": [
     44.2,
@@ -1421,16 +1421,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 41.0,
    "based_on": "2026-12-19",
-   "forecast": 48.4,
+   "forecast": 49.1,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
     "Ridge": 48.3,
     "Gradient boosting": 47.9,
-    "Chronos-Bolt": 49.0
+    "Chronos-Bolt": 51.0
    },
    "band": [
-    20.1,
-    87.0
+    22.6,
+    91.4
    ],
    "last_days": [
     32.5,
@@ -1453,16 +1453,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 55.3,
    "based_on": "2026-12-19",
-   "forecast": 50.8,
+   "forecast": 51.5,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
     "Ridge": 54.0,
     "Gradient boosting": 41.9,
-    "Chronos-Bolt": 56.4
+    "Chronos-Bolt": 58.6
    },
    "band": [
-    32.6,
-    86.0
+    32.8,
+    90.6
    ],
    "last_days": [
     40.2,
@@ -1485,16 +1485,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 84.0,
    "based_on": "2026-12-19",
-   "forecast": 59.5,
+   "forecast": 60.0,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 65.3,
     "Gradient boosting": 44.7,
-    "Chronos-Bolt": 68.4
+    "Chronos-Bolt": 70.1
    },
    "band": [
-    32.8,
-    101.7
+    34.5,
+    104.1
    ],
    "last_days": [
     54.5,
@@ -1517,16 +1517,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 106.2,
    "based_on": "2026-12-19",
-   "forecast": 77.4,
+   "forecast": 78.3,
    "forecast_cat": "Unhealthy",
    "models": {
     "Ridge": 77.5,
     "Gradient boosting": 65.6,
-    "Chronos-Bolt": 89.2
+    "Chronos-Bolt": 91.7
    },
    "band": [
-    46.2,
-    137.0
+    47.7,
+    141.3
    ],
    "last_days": [
     64.3,
@@ -1554,11 +1554,11 @@
    "models": {
     "Ridge": 48.1,
     "Gradient boosting": 36.3,
-    "Chronos-Bolt": 49.2
+    "Chronos-Bolt": 49.1
    },
    "band": [
-    22.7,
-    85.8
+    25.2,
+    79.7
    ],
    "last_days": [
     39.9,
@@ -1581,16 +1581,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 45.7,
    "based_on": "2026-12-19",
-   "forecast": 48.8,
+   "forecast": 48.9,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
     "Ridge": 50.1,
     "Gradient boosting": 45.2,
-    "Chronos-Bolt": 51.0
+    "Chronos-Bolt": 51.5
    },
    "band": [
-    24.2,
-    88.0
+    27.5,
+    83.4
    ],
    "last_days": [
     43.2,
@@ -1613,16 +1613,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 47.0,
    "based_on": "2026-12-19",
-   "forecast": 46.2,
+   "forecast": 45.8,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
     "Ridge": 48.9,
     "Gradient boosting": 40.0,
-    "Chronos-Bolt": 49.6
+    "Chronos-Bolt": 48.5
    },
    "band": [
-    23.2,
-    84.1
+    25.2,
+    80.1
    ],
    "last_days": [
     31.1,
@@ -1645,16 +1645,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 37.3,
    "based_on": "2026-12-19",
-   "forecast": 41.7,
+   "forecast": 42.7,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
     "Ridge": 45.3,
     "Gradient boosting": 36.2,
-    "Chronos-Bolt": 43.5
+    "Chronos-Bolt": 46.6
    },
    "band": [
-    18.1,
-    78.0
+    20.7,
+    87.2
    ],
    "last_days": [
     32.9,
@@ -1677,16 +1677,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 53.0,
    "based_on": "2026-12-19",
-   "forecast": 49.9,
+   "forecast": 49.6,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
     "Ridge": 52.7,
     "Gradient boosting": 40.3,
-    "Chronos-Bolt": 56.8
+    "Chronos-Bolt": 55.7
    },
    "band": [
-    27.9,
-    94.8
+    30.3,
+    86.4
    ],
    "last_days": [
     43.0,
@@ -1709,16 +1709,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 27.5,
    "based_on": "2026-12-19",
-   "forecast": 37.8,
+   "forecast": 38.3,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
     "Ridge": 39.4,
     "Gradient boosting": 37.4,
-    "Chronos-Bolt": 36.6
+    "Chronos-Bolt": 38.1
    },
    "band": [
-    8.9,
-    69.1
+    11.0,
+    71.6
    ],
    "last_days": [
     15.1,
@@ -1741,16 +1741,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 26.2,
    "based_on": "2026-12-19",
-   "forecast": 38.4,
+   "forecast": 39.1,
    "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
     "Ridge": 39.0,
     "Gradient boosting": 40.3,
-    "Chronos-Bolt": 35.9
+    "Chronos-Bolt": 38.0
    },
    "band": [
-    11.1,
-    70.4
+    12.9,
+    78.7
    ],
    "last_days": [
     27.4,
@@ -1773,16 +1773,16 @@
    "last_reading": "2026-12-19 19:00:00",
    "today": 71.7,
    "based_on": "2026-12-19",
-   "forecast": 56.3,
-   "forecast_cat": "Unhealthy",
+   "forecast": 53.1,
+   "forecast_cat": "Unhealthy for sensitive groups",
    "models": {
     "Ridge": 57.6,
     "Gradient boosting": 43.9,
-    "Chronos-Bolt": 67.4
+    "Chronos-Bolt": 57.8
    },
    "band": [
-    12.7,
-    177.0
+    25.5,
+    90.1
    ],
    "last_days": [
     47.1,

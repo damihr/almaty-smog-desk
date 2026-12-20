@@ -3830,12 +3830,12 @@
    "Ridge": 78.7,
    "Gradient boosting": 79.4,
    "LSTM": 64.4,
-   "Chronos-Bolt (zero-shot)": 94.8,
-   "Ensemble (average)": 79.3
+   "Chronos-Bolt (zero-shot)": 97.7,
+   "Ensemble (average)": 80.1
   },
   "chronos_band": [
-   61.7,
-   131.5
+   65.4,
+   135.9
   ],
   "votes_indoors": 4,
   "n_models": 4

@@ -3,7 +3,7 @@
  "based_on": "2026-12-20",
  "for": "2026-12-21",
  "pm25_today": 126.1,
- "pm25_tomorrow_forecast": 86.7,
+ "pm25_tomorrow_forecast": 88.4,
  "warning_cut": 37.5,
  "limit": 35.4,
  "verdict": "INDOORS",
@@ -18,9 +18,9 @@
   "2026-12-20": 126.1
  },
  "tomorrow_weather": {
-  "temp_min": -5.7,
-  "wind": 4.7,
-  "precip": 5.4
+  "temp_min": -5.0,
+  "wind": 5.4,
+  "precip": 2.9
  },
  "hourly_recent": {
   "time": [

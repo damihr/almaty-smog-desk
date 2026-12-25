@@ -2420,7 +2420,7 @@
    63.29999923706055,
    45.79999923706055,
    42.599998474121094,
-   48.599998474121094,
+   48.70000076293945,
    58.29999923706055,
    54.099998474121094,
    44.29999923706055,
@@ -3828,14 +3828,14 @@
   "pred": {
    "Persistence": 83.5,
    "Ridge": 88.3,
-   "Gradient boosting": 95.4,
-   "LSTM": 93.3,
-   "Chronos-Bolt (zero-shot)": 81.5,
-   "Ensemble (average)": 89.6
+   "Gradient boosting": 95.6,
+   "LSTM": 86.3,
+   "Chronos-Bolt (zero-shot)": 81.4,
+   "Ensemble (average)": 87.9
   },
   "chronos_band": [
-   49.9,
-   114.9
+   49.7,
+   115.2
   ],
   "votes_indoors": 4,
   "n_models": 4

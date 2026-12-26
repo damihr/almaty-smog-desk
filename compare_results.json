@@ -3824,18 +3824,18 @@
   "based_on": "2026-12-26",
   "for": "2026-12-27",
   "cut": 37.5,
-  "today": 84.6,
+  "today": 85.0,
   "pred": {
-   "Persistence": 84.6,
-   "Ridge": 89.2,
-   "Gradient boosting": 109.1,
-   "LSTM": 83.4,
-   "Chronos-Bolt (zero-shot)": 80.2,
-   "Ensemble (average)": 90.5
+   "Persistence": 85.0,
+   "Ridge": 89.1,
+   "Gradient boosting": 109.5,
+   "LSTM": 77.4,
+   "Chronos-Bolt (zero-shot)": 80.4,
+   "Ensemble (average)": 89.1
   },
   "chronos_band": [
-   50.7,
-   111.5
+   51.0,
+   111.8
   ],
   "votes_indoors": 4,
   "n_models": 4

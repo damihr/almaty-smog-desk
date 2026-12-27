@@ -3829,9 +3829,9 @@
    "Persistence": 64.7,
    "Ridge": 72.6,
    "Gradient boosting": 100.5,
-   "LSTM": 93.5,
+   "LSTM": 87.9,
    "Chronos-Bolt (zero-shot)": 61.8,
-   "Ensemble (average)": 82.1
+   "Ensemble (average)": 80.7
   },
   "chronos_band": [
    37.3,

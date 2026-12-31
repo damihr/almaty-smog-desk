@@ -3827,11 +3827,11 @@
   "today": 99.7,
   "pred": {
    "Persistence": 99.7,
-   "Ridge": 93.1,
-   "Gradient boosting": 133.2,
-   "LSTM": 90.7,
+   "Ridge": 93.4,
+   "Gradient boosting": 131.4,
+   "LSTM": 90.9,
    "Chronos-Bolt (zero-shot)": 95.2,
-   "Ensemble (average)": 103.1
+   "Ensemble (average)": 102.7
   },
   "chronos_band": [
    60.5,
